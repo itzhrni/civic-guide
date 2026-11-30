@@ -202,11 +202,6 @@ Configure the required API endpoints and environment variables before running lo
 **Live Application:** [Civic Bridge](https://restore-aws-integration.d3b4pme60q29ai.amplifyapp.com/)
 
 ---
----
-
-**Off Campus Code:** `7RJJKJ`
-
----
 <div align="center">
 
 **Built with the vision of making government assistance more accessible.**
